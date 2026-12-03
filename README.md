@@ -1,6 +1,8 @@
 # Sentiment-Augmented Crypto Volatility Forecasting
 
-This project applies sentiment analysis to predict short-term volatility in the cryptocurrency market using advanced machine learning techniques. Real-time news data is collected using the GNews API and analysed with VADER sentiment scoring. Combined with historical price data from CoinGecko, the model predicts 24-hour realized volatility for Bitcoin.
+> **Update (Nov 2026):** I re-evaluated this project with stricter checks. I found duplicate rows and a sentiment column that duplicated lagged volatility, then re-tested on clean data. A simple HAR model beats the naive forecast by 18%; news sentiment adds no measurable accuracy. See [REEVALUATION.md](REEVALUATION.md).
+
+This project applies sentiment analysis to predict short-term volatility in the cryptocurrency market using advanced machine learning techniques. Real-time news data is collected using the GNews API and analysed with VADER sentiment scoring. Combined with historical price data from CoinGecko, the model predicts 24-hour realized volatility for major crypto currencies.
 
 ## 📂 Project Structure
 
@@ -15,8 +17,6 @@ This project applies sentiment analysis to predict short-term volatility in the 
 
 - Time-series-aware train/test splits to avoid lookahead bias.
 - SHAP-based explainability to interpret model predictions.
-- High performance: R² = 0.914, MAE = 0.000229, RMSE = 0.001623.
-- Shows how negative sentiment increases predicted volatility due to loss aversion.
 
 ## 📈 Dashboard
 
